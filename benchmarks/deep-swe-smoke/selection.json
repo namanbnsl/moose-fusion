@@ -1,0 +1,26 @@
+{
+  "benchmark": "DataCurve DeepSWE",
+  "source": "https://github.com/datacurve-ai/deep-swe",
+  "source_revision": "578129c4334f6656a92a1c629af63a530596f169",
+  "selected_at": "2026-06-14",
+  "tasks": [
+    {
+      "id": "anko-default-function-arguments",
+      "language": "go",
+      "repository": "https://github.com/mattn/anko",
+      "base_commit": "9d2d84bb1564e9513287998c56ccf16c01c19008"
+    },
+    {
+      "id": "httpx-multipart-response-parsing",
+      "language": "python",
+      "repository": "https://github.com/encode/httpx",
+      "base_commit": "b5addb64f0161ff6bfe94c124ef76f6a1fba5254"
+    },
+    {
+      "id": "yjs-map-conflict-detection",
+      "language": "javascript",
+      "repository": "https://github.com/yjs/yjs",
+      "base_commit": "7795050a749bd1111cbbdd9d0219b27226a8e710"
+    }
+  ]
+}
